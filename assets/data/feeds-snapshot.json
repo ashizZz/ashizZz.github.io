@@ -1,15 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T16:54:22.661Z",
+  "generatedAt": "2026-12-20T21:09:04.962Z",
   "maxItemsPerFeed": 10,
   "maxAgeDays": 7,
   "feedCount": 55,
-  "itemCount": 207,
+  "itemCount": 175,
   "feedErrors": [
     {
-      "name": "Graham Cluley",
-      "url": "https://www.grahamcluley.com/feed/",
-      "error": "Unexpected close tag\nLine: 50\nColumn: 7\nChar: >"
+      "name": "Cyber Security News",
+      "url": "https://www.cybersecuritynews.com/feed/",
+      "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+    },
+    {
+      "name": "HackRead",
+      "url": "https://www.hackread.com/feed",
+      "error": "HTTP 415"
     },
     {
       "name": "Cisco Talos Intelligence",
@@ -47,6 +52,11 @@
       "error": "HTTP 404"
     },
     {
+      "name": "About DFIR",
+      "url": "https://aboutdfir.com/feed",
+      "error": "HTTP 415"
+    },
+    {
       "name": "Microsoft Security Response Center",
       "url": "https://msrc-blog.microsoft.com/feed",
       "error": "HTTP 404"
@@ -59,12 +69,12 @@
     {
       "name": "r/netsec",
       "url": "https://www.reddit.com/r/netsec/.rss",
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "name": "r/blueteamsec",
       "url": "https://www.reddit.com/r/blueteamsec/.rss",
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "name": "HackerOne Blog",
@@ -74,24 +84,108 @@
   ],
   "items": [
     {
-      "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
-      "link": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
-      "description": "Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials. The project published its Wireshark 5.0.1 release notes alongside security advisories dated December 16, 2026. Users running Wireshark 5.0.0 should upgrade to 5.0.1 […] The post Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=186035",
-      "pubDate": "2026-12-20T16:42:57.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "description": "Comments",
+      "guid": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "pubDate": "2026-12-20T19:52:05.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
     },
     {
-      "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
-      "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
-      "description": "Acronis says hackers have exploited two high-severity flaws in its Backup plugin for cPanel & WHM on Linux. The flaws, tracked as CVE-2026-152070 and CVE-2026-152079, could let attackers with limited access to a vulnerable server gain higher permissions. Acronis described the attacks as limited and targeted. However, they did not say how many servers were […] The post Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185249",
-      "pubDate": "2026-12-20T16:25:32.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
+      "title": "NcStatusCheck",
+      "link": "https://kitploit.com/en/tools/gitlab/ezeo/ncstatuscheck",
+      "description": "Monitoring centralisé pour instances Nextcloud multiples",
+      "guid": "https://kitploit.com/en/tools/gitlab/ezeo/ncstatuscheck",
+      "pubDate": "2026-12-20T19:43:39.000Z",
+      "sourceName": "KitPloit",
+      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
+      "category": "offensive",
+      "imageUrl": "https://assets.kitploit.com/production/public/tools/67149/c02c0152d074da6b314bccac5e0dcbba28c3d82850a679a527d0804e0f617551-display-v1.webp"
+    },
+    {
+      "title": "20 AI Security Questions Every Hacker Should Be Asking (With Practical Examples)",
+      "link": "https://medium.com/@verylazytech/20-ai-security-questions-every-hacker-should-be-asking-with-practical-examples-cda9706af4bf?source=rss------bug_bounty-5",
+      "description": "Have you ever wondered how easily a modern AI can be tricked into leaking secrets? According to a recent DEF CON survey, over 40% of… Continue reading on Medium »",
+      "guid": "https://medium.com/p/cda9706af4bf",
+      "pubDate": "2026-12-20T18:44:54.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/2600/0*IEdqe4aQMW3-fl6r"
+    },
+    {
+      "title": "gingersnap",
+      "link": "https://kitploit.com/en/tools/github/frankheat/gingersnap",
+      "description": "Android HTTP(S) intercepting proxy, fully on-device",
+      "guid": "https://kitploit.com/en/tools/github/frankheat/gingersnap",
+      "pubDate": "2026-12-20T18:43:17.000Z",
+      "sourceName": "KitPloit",
+      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
+      "category": "offensive",
+      "imageUrl": "https://assets.kitploit.com/production/public/tools/67151/7ae9d7b00645ca3c4d90336089d69c9b2a317d91c38789e7b579428052ad0345-display-v1.webp"
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "description": "Comments",
+      "guid": "https://github.com/deepseek-ai/3fs",
+      "pubDate": "2026-12-20T18:22:56.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "description": "Comments",
+      "guid": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "pubDate": "2026-12-20T18:11:16.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "description": "Comments",
+      "guid": "https://luxir.org/",
+      "pubDate": "2026-12-20T17:54:24.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "skyvern v1.0.59",
+      "link": "https://kitploit.com/en/posts/skyvern-988c58aec68345df",
+      "description": "Automate browser based workflows with AI",
+      "guid": "https://kitploit.com/en/posts/skyvern-988c58aec68345df",
+      "pubDate": "2026-12-20T17:42:59.000Z",
+      "sourceName": "KitPloit",
+      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
+      "category": "offensive",
+      "imageUrl": "https://assets.kitploit.com/production/public/tools/13130/cd2caa0604f940415bfa00c130ec992ebedfbc7934ddf00df0bca03af2248677.png"
+    },
+    {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "link": "https://loderunner2099.techpique.com",
+      "description": "Comments",
+      "guid": "https://loderunner2099.techpique.com",
+      "pubDate": "2026-12-20T17:41:43.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "CISA Added 22 Actively Exploited Flaws in One Day — How to Triage the List Without Panicking",
+      "link": "https://medium.com/@jackbug/cisa-added-22-actively-exploited-flaws-in-one-day-how-to-triage-the-list-without-panicking-5b7e9705b0c5?source=rss------bug_bounty-5",
+      "description": "The 16 December KEV update mixes brand-new perimeter bugs with flaws from 2022. Continue reading on Medium »",
+      "guid": "https://medium.com/p/5b7e9705b0c5",
+      "pubDate": "2026-12-20T17:19:03.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty"
     },
     {
       "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13",
@@ -135,11 +229,11 @@
       "category": "news"
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
       "description": "Comments",
-      "guid": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "pubDate": "2026-12-20T15:23:44.000Z",
+      "guid": "https://news.ycombinator.com/item?id=50977627",
+      "pubDate": "2026-12-20T15:06:01.000Z",
       "sourceName": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/rss",
       "category": "community"
@@ -231,16 +325,6 @@
       "category": "news"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "description": "Comments",
-      "guid": "https://github.com/LEXUGE/robotic",
-      "pubDate": "2026-12-20T12:37:23.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
       "title": "The 2026 Bug Bounty Economy In Numbers",
       "link": "https://kd-200.medium.com/the-2026-bug-bounty-economy-in-numbers-d6414d5dbca0?source=rss------bug_bounty-5",
       "description": "Totals up, the middle squeezed, the top end richer: the real 2026 figures from HackerOne, Google and GitHub, and a small money model that… Continue reading on Medium »",
@@ -273,16 +357,6 @@
       "imageUrl": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-32.png?resize=1024%2C432&#038;ssl=1"
     },
     {
-      "title": "40C3 – Schedule Calendar",
-      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "description": "Comments",
-      "guid": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "pubDate": "2026-12-20T10:20:00.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
       "title": "Show HN: A web browser for going down rabbit holes",
       "link": "https://news.ycombinator.com/item?id=50975131",
       "description": "Comments",
@@ -291,16 +365,6 @@
       "sourceName": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/rss",
       "category": "community"
-    },
-    {
-      "title": "How I Took Over an Admin Account for $29 (No Exploit Required)",
-      "link": "https://hellokbit.medium.com/how-i-took-over-an-admin-account-for-29-no-exploit-required-83926dda0d9b?source=rss------bug_bounty-5",
-      "description": "During a recent security assessment, I came across one of those bugs that doesn’t need a clever exploit, a zero-day, or any fancy tooling… Continue reading on Medium »",
-      "guid": "https://medium.com/p/83926dda0d9b",
-      "pubDate": "2026-12-20T09:47:38.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty"
     },
     {
       "title": "unleashed-firmware unlshd-098",
@@ -334,37 +398,6 @@
       "category": "community"
     },
     {
-      "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
-      "link": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
-      "description": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The December 18 announcement, written by co-founder and Responsible Scaling Officer Sam McCandlish, targets pretraining, the first stage of building a large language model (LLM). It […] The post Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=186030",
-      "pubDate": "2026-12-20T07:30:11.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
-    },
-    {
-      "title": "A Fake Amazon Recall Voicemail Landed on My Phone",
-      "link": "https://aboutdfir.com/fake-amazon-recall-voicemail/",
-      "description": "I recognized an Amazon recall voicemail as impersonation and traced it to a fake sign-in page. Here’s what the evidence shows and where to report phishing URLs.",
-      "guid": "https://aboutdfir.com/?p=10678",
-      "pubDate": "2026-12-20T06:39:17.000Z",
-      "sourceName": "About DFIR",
-      "sourceUrl": "https://aboutdfir.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://aboutdfir.com/wp-content/uploads/amazon-recall-voicemail-transcript.png"
-    },
-    {
-      "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
-      "link": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-      "description": "A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed three attack-kit versions within seven hours. The malware hid in the Vite development server and searched for AI coding tool logins and other secrets. […] The post Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185226",
-      "pubDate": "2026-12-20T06:07:55.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
-    },
-    {
       "title": "Win11Debloat — Updated!",
       "link": "https://kitploit.com/en/posts/win11debloat-a73dc425a48138e9",
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
@@ -374,28 +407,6 @@
       "sourceUrl": "http://feeds.feedburner.com/PentestTools",
       "category": "offensive",
       "imageUrl": "https://assets.kitploit.com/production/public/tools/48596/2c05039021e5df4e988311c0ce6232bca2e798a670167f8290b2e0a048503f7e.png"
-    },
-    {
-      "title": "OWASP Top 10 Explained With Real Attack Examples Every Tester Should Know",
-      "link": "https://nitingavhane.medium.com/owasp-top-10-explained-with-real-attack-examples-every-tester-should-know-88571586d4e0?source=rss------bug_bounty-5",
-      "description": "All ten risks with a real example and a test for each, so you can use the list as a checklist on your next target. Continue reading on Medium »",
-      "guid": "https://medium.com/p/88571586d4e0",
-      "pubDate": "2026-12-20T03:31:01.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/2048/1*7GaZ8lA4amd5xAaXJ-B8Bg.jpeg"
-    },
-    {
-      "title": "AboutDFIR’s New Look and What Changed After the Year-End Overhaul",
-      "link": "https://aboutdfir.com/aboutdfir-new-look-and-site-update/",
-      "description": "AboutDFIR’s new DA logo and beveled wordmark, clearer homepage guidance, 346 verified training metadata improvements, expanded glossary and media, 2027 conferences, directories, and contributor tools.",
-      "guid": "https://aboutdfir.com/?p=10607",
-      "pubDate": "2026-12-20T03:05:24.000Z",
-      "sourceName": "About DFIR",
-      "sourceUrl": "https://aboutdfir.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://aboutdfir.com/wp-content/uploads/aboutdfir-da-monogram-150x150.png"
     },
     {
       "title": "chisel v1.13.1",
@@ -442,17 +453,6 @@
       "imageUrl": "https://assets.kitploit.com/production/public/tools/67141/daaa5968f20b6012a341c363f17a2e898b5bacda424f826a384684f6f1168cf3-display-v1.webp"
     },
     {
-      "title": "gods-eye-view — Updated!",
-      "link": "https://kitploit.com/en/posts/gods-eye-view-09d73b735680721d",
-      "description": "Interactive 3D globe aggregating live open-source data on flights, ships, satellites, earthquakes, traffic, and public cameras, with voice control and sensor-style visual filters.",
-      "guid": "https://kitploit.com/en/posts/gods-eye-view-09d73b735680721d",
-      "pubDate": "2026-12-19T17:40:31.000Z",
-      "sourceName": "KitPloit",
-      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
-      "category": "offensive",
-      "imageUrl": "https://assets.kitploit.com/production/public/tools/53672/09c94b234669ea9515f9053020e0b82f876aefc0f7898ebea29afe34ace3c115-display-v1.webp"
-    },
-    {
       "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
       "link": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
       "description": "US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme. A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including […]",
@@ -483,27 +483,6 @@
       "category": "news"
     },
     {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "description": "Comments",
-      "guid": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "pubDate": "2026-12-19T14:15:53.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
-      "title": "dbeaver — Updated!",
-      "link": "https://kitploit.com/en/posts/dbeaver-bc4389d1561cbdb7",
-      "description": "Free universal database tool and SQL client",
-      "guid": "https://kitploit.com/en/posts/dbeaver-bc4389d1561cbdb7",
-      "pubDate": "2026-12-19T13:39:26.000Z",
-      "sourceName": "KitPloit",
-      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
-      "category": "offensive",
-      "imageUrl": "https://assets.kitploit.com/production/public/tools/3039/293af935dddfc9daf9933c34392ad286c8231cd8bd5ccd6759ce9770736ae944.png"
-    },
-    {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
@@ -522,17 +501,6 @@
       "sourceName": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/rss",
       "category": "news"
-    },
-    {
-      "title": "MuseAi-Guard",
-      "link": "https://kitploit.com/en/tools/gitlab/git-fed/museai-guard",
-      "description": "Muse Guard — a cage for your AI agent, built after one went rogue: a complete rebuild on the MSP-1 setup protocol.",
-      "guid": "https://kitploit.com/en/tools/gitlab/git-fed/museai-guard",
-      "pubDate": "2026-12-19T11:50:22.000Z",
-      "sourceName": "KitPloit",
-      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
-      "category": "offensive",
-      "imageUrl": "https://assets.kitploit.com/production/public/tools/67028/8f45b8dc58aece0c18b7bcf2434913d83a9db7e55183fd611f4d96313bd662ae-display-v1.webp"
     },
     {
       "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
@@ -587,46 +555,6 @@
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "category": "news",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg"
-    },
-    {
-      "title": "End of 2026 – Massive Content Overhaul",
-      "link": "https://aboutdfir.com/end-of-2026-massive-content-overhaul/",
-      "description": "As 2026 heads to its logical end, and as DFIR and Cyber Security have been dealing with the most incredible increase in work ever experienced across Q4, I’ve been thinking about how much it matters to have reliable information at hand when a case comes in. When you’re working an incident and every hour counts, […]",
-      "guid": "https://aboutdfir.com/?p=10053",
-      "pubDate": "2026-12-19T06:14:52.000Z",
-      "sourceName": "About DFIR",
-      "sourceUrl": "https://aboutdfir.com/feed",
-      "category": "offensive"
-    },
-    {
-      "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-      "link": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-      "description": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026. In its preliminary post-incident review, Microsoft said the scan exposed a software defect that caused some storage servers to stop handling requests. The company found […] The post Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185651",
-      "pubDate": "2026-12-19T02:49:03.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
-    },
-    {
-      "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
-      "link": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-      "description": "New Zealand’s National Emergency Management Agency (NEMA) has issued its first dedicated household advisory on cyber disruption, asking residents to keep enough food, drinking water and other essentials to last at least three days. The guidance, published on December 14, 2026, covers both cyberattacks and major technology outages that could interrupt banking, shopping, communications and […] The post New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185293",
-      "pubDate": "2026-12-19T02:40:45.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
-    },
-    {
-      "title": "Best VPN Free Trials for Students: Try Before You Spend Your Budget",
-      "link": "https://hackread.com/best-vpn-free-trials-for-students/",
-      "description": "Here are the best free trial VPN deals for US college students. Compare NordVPN, Surfshark, CyberGhost, and ExpressVPN in terms of features and trial terms.",
-      "guid": "https://hackread.com/?p=153840",
-      "pubDate": "2026-12-19T02:01:18.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
     },
     {
       "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
@@ -713,7 +641,7 @@
     {
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
       "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "description": "Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+      "description": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
       "guid": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
       "pubDate": "2026-12-18T20:11:56.000Z",
       "sourceName": "Dark Reading",
@@ -731,16 +659,6 @@
       "category": "news"
     },
     {
-      "title": "1Password Says Fake Job Interview Led to November Data Breach",
-      "link": "https://hackread.com/1password-fake-job-interview-november-data-breach/",
-      "description": "1Password says a fake job interview led to its November data breach. The attacker stole customer account records, but encrypted vaults were left untouched.",
-      "guid": "https://hackread.com/?p=153825",
-      "pubDate": "2026-12-18T19:51:54.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
-    },
-    {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "description": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
@@ -748,6 +666,16 @@
       "pubDate": "2026-12-18T18:38:26.000Z",
       "sourceName": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/rss.xml",
+      "category": "news"
+    },
+    {
+      "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
+      "description": "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages that ask travellers to pay for their bookings again. Read more in my article on the Hot for Security blog.",
+      "guid": "https://grahamcluley.com/?p=17352451",
+      "pubDate": "2026-12-18T18:30:02.000Z",
+      "sourceName": "Graham Cluley",
+      "sourceUrl": "https://www.grahamcluley.com/feed/",
       "category": "news"
     },
     {
@@ -771,16 +699,6 @@
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "category": "news",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
-    },
-    {
-      "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
-      "link": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
-      "description": "Fake IT support calls on Microsoft Teams led to SharePoint data theft at two organisations. Cynet found signs of Microsoft 365 sessions being reused.",
-      "guid": "https://hackread.com/?p=153812",
-      "pubDate": "2026-12-18T17:31:56.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
     },
     {
       "title": "A not-so-secret key exposed every Govee smart device on the planet",
@@ -812,16 +730,6 @@
       "sourceUrl": "https://www.microsoft.com/security/blog/feed",
       "category": "cloud",
       "imageUrl": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.webp"
-    },
-    {
-      "title": "DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS",
-      "link": "https://hackread.com/doj-cyberattack-legacy-system-nemesiis/",
-      "description": "The US DOJ confirms a cyberattack hit a legacy system. Gambit Security links the incident to NemesIIS and reports access to AWS vulnerability reports.",
-      "guid": "https://hackread.com/?p=153794",
-      "pubDate": "2026-12-18T15:05:41.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
     },
     {
       "title": "Booking.com data breach puts customers’ passports and IDs at risk",
@@ -865,24 +773,14 @@
       "category": "news"
     },
     {
-      "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-      "link": "https://cybersecuritynews.com/ai-gateways/",
-      "description": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents. The gateway was a honeypot, a monitored system set […] The post Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185446",
-      "pubDate": "2026-12-18T14:57:25.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
-    },
-    {
-      "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
-      "link": "https://cybersecuritynews.com/self-spreading-xred-malware/",
-      "description": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS). […] The post Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185352",
-      "pubDate": "2026-12-18T14:57:05.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news"
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "description": "Comments",
+      "guid": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "pubDate": "2026-12-18T14:51:24.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
     },
     {
       "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
@@ -902,27 +800,6 @@
       "pubDate": "2026-12-18T14:31:09.000Z",
       "sourceName": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/rss",
-      "category": "news"
-    },
-    {
-      "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
-      "link": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
-      "description": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest invitation form. Both sites borrowed from the everyday work of foreign-policy experts: joining meetings, accepting interview requests, and speaking with journalists. The […] The post Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185268",
-      "pubDate": "2026-12-18T14:26:44.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
-      "category": "news",
-      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicHFJ-Mc7CqER4RjLCv6HsUJVAVcJoA_Qt1Wxi7SPCt5FWsPOeQPXtYtqpgjv1NlwrDKgCJIIHcheUTV76vFc56gkSVnzh6jrGsgPr_iBbTHRqA7hlGUUKKoz4_CvYMTKziCgKYOZ3scHx5m-AJO-sX8b_Epb_1TcXmyVd8IgLs9Bu9vCfzfcbG1DJs7Q/s1600/Pairwise%20registration%20(Source%20-%20IRU).webp"
-    },
-    {
-      "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
-      "link": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
-      "description": "Deloitte LLP’s U.S. payroll data breach affected 389,450 people, including 37,296 Texas residents, according to a December 15 filing with the Texas attorney general indexed by BreachTally. The filing lists names, Social Security numbers, dates of birth and bank account information among the data exposed. The overall count does not mean every affected person had […] The post Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People appeared first on Cyber Security News.",
-      "guid": "https://cybersecuritynews.com/?p=185389",
-      "pubDate": "2026-12-18T14:01:53.000Z",
-      "sourceName": "Cyber Security News",
-      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
       "category": "news"
     },
     {
@@ -975,16 +852,6 @@
       "sourceName": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/rss",
       "category": "news"
-    },
-    {
-      "title": "InfoSec News Nuggets – 12/18/2026",
-      "link": "https://aboutdfir.com/infosec-news-nuggets-12-18-2026/",
-      "description": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft A fake recruiter approached a 1Password developer on LinkedIn and sent a coding exercise that, when run on a personal computer on November 14, carried malicious code. From there the attacker reached the developer’s corporate Linux machine over an existing […]",
-      "guid": "https://aboutdfir.com/?p=9503",
-      "pubDate": "2026-12-18T12:19:12.000Z",
-      "sourceName": "About DFIR",
-      "sourceUrl": "https://aboutdfir.com/feed",
-      "category": "offensive"
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -1226,7 +1093,7 @@
       "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
       "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
       "description": "",
-      "guid": "https://www.crowdstrike.com/?p=104622",
+      "guid": "https://www.crowdstrike.com/?p=639670",
       "pubDate": "2026-12-18T06:00:00.000Z",
       "sourceName": "CrowdStrike Blog",
       "sourceUrl": "https://www.crowdstrike.com/blog/feed",
@@ -1260,36 +1127,6 @@
       "pubDate": "2026-12-18T00:39:00.000Z",
       "sourceName": "Risky Business",
       "sourceUrl": "https://risky.biz/feeds/risky-business",
-      "category": "news"
-    },
-    {
-      "title": "We Still Need to Memorise",
-      "link": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "description": "Comments",
-      "guid": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "pubDate": "2026-12-18T00:31:00.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
-      "title": "“No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security",
-      "link": "https://hackread.com/algorithm-coinspaid-devs-engineering-quantum-security/",
-      "description": "The company calls for crypto-agility, coordinated industry action and responsible communication following recent advances in AI-assisted cryptographic research.",
-      "guid": "https://hackread.com/?p=153783",
-      "pubDate": "2026-12-18T00:12:22.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
-    },
-    {
-      "title": "Booking.com Warns Passport and ID Data Is at Risk After Vendor Breach",
-      "link": "https://hackread.com/booking-com-passport-id-data-risk-after-vendor-breach/",
-      "description": "Booking.com warns customers that passport details, ID images and verification results may have been accessed in a breach at a third-party ID provider.",
-      "guid": "https://hackread.com/?p=153785",
-      "pubDate": "2026-12-17T23:43:17.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
       "category": "news"
     },
     {
@@ -1356,46 +1193,6 @@
       "imageUrl": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/16/fig1-2.png"
     },
     {
-      "title": "What if the genie helped us experience beauty in code?",
-      "link": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "description": "Comments",
-      "guid": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "pubDate": "2026-12-17T18:56:02.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
-      "title": "5 Cyber Range Platforms to Consider in 2026",
-      "link": "https://hackread.com/cyber-range-platforms-2026/",
-      "description": "Compare five cyber range platforms for SOC teams, from live-fire team exercises to instructor-led missions, and learn how to build a readiness program.",
-      "guid": "https://hackread.com/?p=153768",
-      "pubDate": "2026-12-17T18:51:19.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "link": "https://mightycamera.com/pro",
-      "description": "Comments",
-      "guid": "https://mightycamera.com/pro",
-      "pubDate": "2026-12-17T17:41:40.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
-      "title": "Fake Holiday Party Invites Are Tricking Windows Users Into Installing ScreenConnect",
-      "link": "https://hackread.com/fake-holiday-party-invites-windows-users-screenconnect/",
-      "description": "Fake Paperless Post, Evite and Punchbowl invitations are distributing legitimate ScreenConnect installers, allowing attackers to access victims' Windows PCs.",
-      "guid": "https://hackread.com/?p=153752",
-      "pubDate": "2026-12-17T17:09:12.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
-    },
-    {
       "title": "How AWS and OpenAI created a more secure training environment for frontier models",
       "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
       "description": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet through DNS during a training run. That makes […]",
@@ -1405,16 +1202,6 @@
       "sourceUrl": "https://aws.amazon.com/blogs/security/feed/",
       "category": "cloud",
       "imageUrl": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/16/amy-herzog-headshot.jpg"
-    },
-    {
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "description": "Comments",
-      "guid": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "pubDate": "2026-12-17T15:51:17.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
     },
     {
       "title": "US states sue AI giants to force stronger safety measures",
@@ -1438,14 +1225,14 @@
       "imageUrl": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/17101704/industrial-threat-report_3_securelist-featured_1200x600_x2-990x400.jpg"
     },
     {
-      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-      "link": "https://hackread.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-      "description": "New York, United States, 17th December 2026, CyberNewswire",
-      "guid": "https://hackread.com/?p=153755",
-      "pubDate": "2026-12-17T14:15:37.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "description": "Comments",
+      "guid": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "pubDate": "2026-12-17T14:00:17.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
     },
     {
       "title": "Holiday shopping? Don’t let scammers spoil the fun",
@@ -1456,16 +1243,6 @@
       "sourceName": "Malwarebytes Labs",
       "sourceUrl": "https://www.malwarebytes.com/blog/feed",
       "category": "research"
-    },
-    {
-      "title": "MetLife Confirms Data Breach at US Group Benefits Portals",
-      "link": "https://hackread.com/metlife-confirms-data-breach-us-group-benefits-portals/",
-      "description": "MetLife, a major global financial services and insurance company headquartered in New York City, restored its US Group…",
-      "guid": "https://hackread.com/?p=153739",
-      "pubDate": "2026-12-17T13:40:58.000Z",
-      "sourceName": "HackRead",
-      "sourceUrl": "https://www.hackread.com/feed",
-      "category": "news"
     },
     {
       "title": "From APK to RCE: Exploiting dependency confusion in Flutter’s Android ecosystem",
@@ -1610,16 +1387,6 @@
       "imageUrl": "https://isc.sans.edu/diaryimages/images/Mishal_Thomas_pic1.png"
     },
     {
-      "title": "InfoSec News Nuggets – 12/17/2026",
-      "link": "https://aboutdfir.com/infosec-news-nuggets-12-17-2026/",
-      "description": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls Cisco disclosed CVE-2026-131524, a CVSS 10.0 flaw in the VPN web server of Secure Firewall ASA and FTD software that lets an unauthenticated remote attacker run code as root or crash the device when remote-access VPN is enabled. Cisco became aware […]",
-      "guid": "https://aboutdfir.com/?p=9488",
-      "pubDate": "2026-12-17T11:31:35.000Z",
-      "sourceName": "About DFIR",
-      "sourceUrl": "https://aboutdfir.com/feed",
-      "category": "offensive"
-    },
-    {
       "title": "Your private conversation could end up on someone else’s Apple Watch",
       "link": "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch",
       "description": "Two AI-powered listening features are on pause after beta tests showed they could capture and summarize strangers’ private conversations.",
@@ -1639,6 +1406,16 @@
       "sourceUrl": "https://www.malwarebytes.com/blog/feed",
       "category": "research",
       "imageUrl": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/Figure-1.2-1.png?w=981"
+    },
+    {
+      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+      "link": "https://grahamcluley.com/smashing-security-podcast-497/",
+      "description": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping in AI-generated goth girls. Danny Palmer explains, and recounts how someone slid into his DMs and got answered entirely in Simpsons quotes. All this and more in episode 497 of the \"Smashing Security\" podcast with cybersecurity expert and keynote speaker Graham Cluley, and special guest Danny Palmer.",
+      "guid": "https://grahamcluley.com/?p=17352441",
+      "pubDate": "2026-12-17T07:27:23.000Z",
+      "sourceName": "Graham Cluley",
+      "sourceUrl": "https://www.grahamcluley.com/feed/",
+      "category": "news"
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -1964,7 +1741,7 @@
       "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
       "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
       "description": "",
-      "guid": "https://www.crowdstrike.com/?p=514112",
+      "guid": "https://www.crowdstrike.com/?p=266477",
       "pubDate": "2026-12-15T06:00:00.000Z",
       "sourceName": "CrowdStrike Blog",
       "sourceUrl": "https://www.crowdstrike.com/blog/feed",
@@ -2054,6 +1831,16 @@
       "category": "research"
     },
     {
+      "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
+      "description": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company. Read more in my article on the Hot for Security blog.",
+      "guid": "https://grahamcluley.com/?p=17352435",
+      "pubDate": "2026-12-14T14:16:50.000Z",
+      "sourceName": "Graham Cluley",
+      "sourceUrl": "https://www.grahamcluley.com/feed/",
+      "category": "news"
+    },
+    {
       "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
       "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
       "description": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known. Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known. The system: A running key with odd shifts: each plaintext letter is moved back by an odd number of places set by the key letter under it, so every cipher letter has the opposite alphabet parity to its plaintext letter. The key text is the first two paragraphs of Part V, p. 357, of the Engineer Field Manual, with “Field fortification” replaced by “It”. How it was deciphered: By the contributor’s record, Claude Fable 5.2 (Anthropic), working at his direction, found the key text and the plaintext from the ciphertext alone on 11 November 2026. Checked here with a second decoder: the rule reproduces 489 of 499 letters, and 495 positions have an odd shift. AI’s ability to go through an enormous amount of data, and combining different sources of data in different ways, make it uniquely capable of solving these historical systems.",
@@ -2062,16 +1849,6 @@
       "sourceName": "Schneier on Security",
       "sourceUrl": "https://www.schneier.com/feed/atom/",
       "category": "news"
-    },
-    {
-      "title": "InfoSec News Nuggets – 12/14/2026",
-      "link": "https://aboutdfir.com/infosec-news-nuggets-12-14-2026/",
-      "description": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories GitHub says the May 2026 supply chain attack on its systems exposed information some enterprise customers had provided to the company, with the count of stolen internal repositories now about 4,300, roughly 500 more than first reported. The data is mostly operational […]",
-      "guid": "https://aboutdfir.com/?p=9486",
-      "pubDate": "2026-12-14T11:38:29.000Z",
-      "sourceName": "About DFIR",
-      "sourceUrl": "https://aboutdfir.com/feed",
-      "category": "offensive"
     },
     {
       "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
@@ -2088,7 +1865,7 @@
       "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
       "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
       "description": "",
-      "guid": "https://www.crowdstrike.com/?p=540120",
+      "guid": "https://www.crowdstrike.com/?p=614051",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "sourceName": "CrowdStrike Blog",
       "sourceUrl": "https://www.crowdstrike.com/blog/feed",
@@ -2113,105 +1890,6 @@
       "sourceName": "Intigriti Blog",
       "sourceUrl": "https://www.intigriti.com/blog/feed",
       "category": "bugbounty"
-    },
-    {
-      "title": "I Found a Full ChromeOS VM Escape In Google and Got $5,000.",
-      "link": "https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4",
-      "description": "",
-      "guid": "https://medium.com/p/0527ec7104b1",
-      "pubDate": "2026-12-13T17:55:22.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*pdSCJDU-23PmebPNFO6yJw.png"
-    },
-    {
-      "title": "1.5 Million Government-Issued IDs, Exposed in Public Files",
-      "link": "https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4",
-      "description": "",
-      "guid": "https://medium.com/p/7022e461dbd8",
-      "pubDate": "2026-12-13T17:54:33.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*mxCXRFZzuafUzOa57gMuuA.png"
-    },
-    {
-      "title": "OAuth Redirect URI Manipulation via X-Forwarded-Host Injection",
-      "link": "https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4",
-      "description": "",
-      "guid": "https://medium.com/p/8900a5cc1522",
-      "pubDate": "2026-12-13T17:53:59.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*tpK8sqkIJgixeRIfVJV1dA.png"
-    },
-    {
-      "title": "How I Gather Intelligence Using Just an Email Address | The Power of HUMINT",
-      "link": "https://infosecwriteups.com/how-i-gather-intelligence-using-just-an-email-address-the-power-of-humint-50fa2f507467?source=rss----7b722bfd1b8d---4",
-      "description": "",
-      "guid": "https://medium.com/p/50fa2f507467",
-      "pubDate": "2026-12-13T17:53:44.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*lXsUKpqYhAXO77OOMyHoXA.jpeg"
-    },
-    {
-      "title": "CVE-2025–29927: Authentication Bypass on KOMDIGI Subdomain",
-      "link": "https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc?source=rss----7b722bfd1b8d---4",
-      "description": "",
-      "guid": "https://medium.com/p/3a640a3fedfc",
-      "pubDate": "2026-12-13T17:37:29.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/800/1*MX9AvD5OGNxEydaFbgQfEw.png"
-    },
-    {
-      "title": "CVE-2025–29927: Authentication Bypass on KOMDIGI Subdomain",
-      "link": "https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc?source=rss----7b722bfd1b8d--bug_bounty",
-      "description": "",
-      "guid": "https://medium.com/p/3a640a3fedfc",
-      "pubDate": "2026-12-13T17:37:29.000Z",
-      "sourceName": "Bug Bounty Writeups (Medium)",
-      "sourceUrl": "https://medium.com/feed/bugbountywriteup/tagged/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/800/1*MX9AvD5OGNxEydaFbgQfEw.png"
-    },
-    {
-      "title": "TryHackMe Advent of Cyber 2026 Day 10 : Let Myself In",
-      "link": "https://infosecwriteups.com/tryhackme-advent-of-cyber-2026-day-10-let-myself-in-72778b0a413d?source=rss----7b722bfd1b8d---4",
-      "description": "Introduction Continue reading on InfoSec Write-ups »",
-      "guid": "https://medium.com/p/72778b0a413d",
-      "pubDate": "2026-12-13T17:37:19.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/900/1*T8juvgR331-PG1f49V7ILw.png"
-    },
-    {
-      "title": "Arasaka: Active Directory Enumeration & Privilege Escalation (HackSmarter)",
-      "link": "https://infosecwriteups.com/arasaka-active-directory-enumeration-privilege-escalation-hacksmarter-5e186a14a47d?source=rss----7b722bfd1b8d---4",
-      "description": "",
-      "guid": "https://medium.com/p/5e186a14a47d",
-      "pubDate": "2026-12-13T17:35:18.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Jzl4kEPRolG8s6X6HFCM3Q.png"
-    },
-    {
-      "title": "CVE-2026–111497: How an 8-Byte Buffer Put .NET Applications at Risk",
-      "link": "https://infosecwriteups.com/cve-2026-111497-how-an-8-byte-buffer-put-net-applications-at-risk-5176acb69312?source=rss----7b722bfd1b8d---4",
-      "description": "An overlooked decoder error, a vulnerable native dependency, and the attack surface hiding inside .NET applications. Continue reading on InfoSec Write-ups »",
-      "guid": "https://medium.com/p/5176acb69312",
-      "pubDate": "2026-12-13T17:34:42.000Z",
-      "sourceName": "InfoSec Writeups",
-      "sourceUrl": "https://infosecwriteups.com/feed",
-      "category": "offensive",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1600/0*Mc8XRtacaz8e85Sm"
     }
   ]
 }
