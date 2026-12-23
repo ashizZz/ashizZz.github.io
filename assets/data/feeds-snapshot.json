@@ -1,20 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T22:46:27.785Z",
+  "generatedAt": "2026-12-23T04:57:14.222Z",
   "maxItemsPerFeed": 10,
   "maxAgeDays": 7,
   "feedCount": 55,
-  "itemCount": 168,
+  "itemCount": 188,
   "feedErrors": [
     {
-      "name": "Cyber Security News",
-      "url": "https://www.cybersecuritynews.com/feed/",
-      "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
-    },
-    {
-      "name": "HackRead",
-      "url": "https://www.hackread.com/feed",
-      "error": "HTTP 415"
+      "name": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed",
+      "error": "fetch failed"
     },
     {
       "name": "Cisco Talos Intelligence",
@@ -57,11 +52,6 @@
       "error": "HTTP 404"
     },
     {
-      "name": "About DFIR",
-      "url": "https://aboutdfir.com/feed",
-      "error": "fetch failed"
-    },
-    {
       "name": "Microsoft Security Response Center",
       "url": "https://msrc-blog.microsoft.com/feed",
       "error": "HTTP 404"
@@ -74,12 +64,12 @@
     {
       "name": "r/netsec",
       "url": "https://www.reddit.com/r/netsec/.rss",
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "name": "r/blueteamsec",
       "url": "https://www.reddit.com/r/blueteamsec/.rss",
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "name": "HackerOne Blog",
@@ -88,6 +78,198 @@
     }
   ],
   "items": [
+    {
+      "title": "Yahoo Root SQL Injection: Double URL Decoding Flaw",
+      "link": "https://masimshahzad.medium.com/yahoo-root-sql-injection-double-url-decoding-flaw-726fc581cdb2?source=rss------bug_bounty-5",
+      "description": "How stripping single quotes between two URL-decoding passes handed a legacy Yahoo stock endpoint over to root@localhost SQLi. Continue reading on Medium »",
+      "guid": "https://medium.com/p/726fc581cdb2",
+      "pubDate": "2026-12-23T04:48:01.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1600/1*moJ10OA81HSHfkiWnmD32g.jpeg"
+    },
+    {
+      "title": "Facebook OAuth CSRF: Device Login Token Theft",
+      "link": "https://masimshahzad.medium.com/facebook-oauth-csrf-device-login-token-theft-ba0693eb6fed?source=rss------bug_bounty-5",
+      "description": "How a missing state parameter in Facebook’s IoT device login flow let an attacker bind a victim’s OAuth code to their own session. Continue reading on Medium »",
+      "guid": "https://medium.com/p/ba0693eb6fed",
+      "pubDate": "2026-12-23T04:45:09.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1600/1*CDOnUqrWPFI1GH7KBE1Huw.jpeg"
+    },
+    {
+      "title": "GitHub Desktop RCE: Custom URI Scheme on macOS",
+      "link": "https://masimshahzad.medium.com/github-desktop-rce-custom-uri-scheme-on-macos-6ba475c5b6d2?source=rss------bug_bounty-5",
+      "description": "How a repository deep link and Electron’s shell.openExternal() turned a cloned macOS app bundle into remote code execution. Continue reading on Medium »",
+      "guid": "https://medium.com/p/6ba475c5b6d2",
+      "pubDate": "2026-12-23T04:42:11.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1600/1*UAvNEL46x1p-cY_8-KP3Cw.jpeg"
+    },
+    {
+      "title": "Anthropic’s AI Scanner Flags 85,000 Security Issues Across 594 Open-Source Projects",
+      "link": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+      "description": "Anthropic’s AI-powered OSS Scanner sent 85,077 reports to open-source maintainers by December 15, 2026, after 594 projects signed up for the free service. Maintainers patched 21,337 reported issues, about one in four, according to Anthropic’s December results. The total counts reports, not independently verified vulnerabilities. Some findings were suggestions to make software harder to attack […] The post Anthropic’s AI Scanner Flags 85,000 Security Issues Across 594 Open-Source Projects appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187394",
+      "pubDate": "2026-12-23T04:22:08.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news",
+      "imageUrl": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-946f78ceab-Anthropic-OSS-Scanner2.webp/Featuredimage"
+    },
+    {
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "description": "Comments",
+      "guid": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "pubDate": "2026-12-23T04:04:57.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "Hackers Target DigiCert, Gap, Lowe’s and Barnes & Noble in Widespread Payment Card Attacks",
+      "link": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
+      "description": "Hackers linked to the QuickFetch payment card skimming campaign targeted DigiCert, Gap, Lowe’s and Barnes & Noble in December 2026. In its December 22 report, e-commerce security firm Sansec said it found code designed to steal card details on DigiCert’s shopping cart, one day after attackers altered a vendor script used by Barnes & Noble. […] The post Hackers Target DigiCert, Gap, Lowe’s and Barnes & Noble in Widespread Payment Card Attacks appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187384",
+      "pubDate": "2026-12-23T03:58:27.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news",
+      "imageUrl": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-8b6fa0c19e-QuickFetch-payment-card-attacks1.webp/Featuredimage"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "description": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.",
+      "guid": "https://www.microsoft.com/en-us/security/blog/?p=151599",
+      "pubDate": "2026-12-23T03:35:12.000Z",
+      "sourceName": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/security/blog/feed",
+      "category": "cloud",
+      "imageUrl": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-36.webp"
+    },
+    {
+      "title": "From Scanner Alerts to Confirmed Vulnerabilities: A Complete Guide to Professional Vulnerability…",
+      "link": "https://samadhanshimple.medium.com/from-scanner-alerts-to-confirmed-vulnerabilities-a-complete-guide-to-professional-vulnerability-1cc96b2698bd?source=rss------bug_bounty-5",
+      "description": "Non-member Link: https://samadhanshimple.medium.com/1cc96b2698bd?sk=fcfaef7c0e0de5fc1199700e15bfb742 Continue reading on Medium »",
+      "guid": "https://medium.com/p/1cc96b2698bd",
+      "pubDate": "2026-12-23T03:31:02.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1536/1*4NSjdlSoYNUD7R1oL1dghA.jpeg"
+    },
+    {
+      "title": "SSRF Explained: From a Simple URL Parameter to Cloud Metadata Exposure",
+      "link": "https://nitingavhane.medium.com/ssrf-explained-from-a-simple-url-parameter-to-cloud-metadata-exposure-d9f56a37771e?source=rss------bug_bounty-5",
+      "description": "How a simple URL parameter can make a server fetch internal addresses — and how I test for it safely. Continue reading on Medium »",
+      "guid": "https://medium.com/p/d9f56a37771e",
+      "pubDate": "2026-12-23T03:31:01.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/2048/1*4W0OmThGmIMJjZghoVsw3g.jpeg"
+    },
+    {
+      "title": "Information Disclosure & Broken Authentication Leading to Account Takeover on Kemenhub Subdomain",
+      "link": "https://medium.com/@Bayz0zora_/information-disclosure-broken-authentication-leading-to-account-takeover-on-kemenhub-subdomain-3c94d85948da?source=rss------bug_bounty-5",
+      "description": "How an exposed user manual PDF and weak password policy led to Account Takeover on SIDOPI GO. Continue reading on Medium »",
+      "guid": "https://medium.com/p/3c94d85948da",
+      "pubDate": "2026-12-23T03:21:52.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1080/1*Efv2NX_4Se7zQx6kp0-_0Q.jpeg"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "description": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "guid": "https://www.microsoft.com/en-us/security/blog/?p=151607",
+      "pubDate": "2026-12-23T02:43:08.000Z",
+      "sourceName": "Microsoft Security Blog",
+      "sourceUrl": "https://www.microsoft.com/security/blog/feed",
+      "category": "cloud"
+    },
+    {
+      "title": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data",
+      "link": "https://cybersecuritynews.com/w3c-html-validator-breach/",
+      "description": "An attacker breached the World Wide Web Consortium’s internal infrastructure through a critical vulnerability in its public HTML validator, stealing account password hashes and accessing sensitive records. The intrusion lasted about 32 hours across December 19 and 20, 2026, before W3C detected it and cut off access. The organization has reset all account passwords and […] The post Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187378",
+      "pubDate": "2026-12-23T02:25:23.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news"
+    },
+    {
+      "title": "CVE-2026–105519: The IIS Auth-Bypass That Shipped Alongside NemesIIS",
+      "link": "https://medium.com/@vigneshkumaroffsec/cve-2026-105519-the-iis-auth-bypass-that-shipped-alongside-nemesiis-f9f971523fe0?source=rss------bug_bounty-5",
+      "description": "By Vignesh Kumar | Security Researcher Continue reading on Medium »",
+      "guid": "https://medium.com/p/f9f971523fe0",
+      "pubDate": "2026-12-23T02:24:48.000Z",
+      "sourceName": "Medium Bug Bounty Tag",
+      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
+      "category": "bugbounty",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1600/1*8UjjtSNyVAeY_Geo_7rJcA.png"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "link": "https://isc.sans.edu/diary/rss/33652",
+      "description": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "guid": "https://isc.sans.edu/diary/rss/33652",
+      "pubDate": "2026-12-23T02:00:02.000Z",
+      "sourceName": "SANS Internet Storm Center",
+      "sourceUrl": "https://isc.sans.edu/rssfeed_full.xml",
+      "category": "research"
+    },
+    {
+      "title": "bla bla-agents-3.10.19",
+      "link": "https://kitploit.com/en/posts/bla-7c8e985c12b922d5",
+      "description": "Hardens binaries, Electron ASAR, JS, WASM, Python, and model files against AI reverse-engineering agents using decoy metadata, budget exhaustion, and runtime-equivalent shields.",
+      "guid": "https://kitploit.com/en/posts/bla-7c8e985c12b922d5",
+      "pubDate": "2026-12-23T01:50:58.000Z",
+      "sourceName": "KitPloit",
+      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
+      "category": "offensive",
+      "imageUrl": "https://assets.kitploit.com/production/public/tools/58575/fd9b31a42d7d5dc655cdb37ab6f4fe19ea04f24d659827cbcbe3b18ebec262f4-display-v1.webp"
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "description": "Comments",
+      "guid": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "pubDate": "2026-12-23T01:42:43.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "description": "Comments",
+      "guid": "https://news.ycombinator.com/item?id=51016411",
+      "pubDate": "2026-12-23T00:28:03.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "description": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42.",
+      "guid": "https://unit42.paloaltonetworks.com/?p=192474",
+      "pubDate": "2026-12-22T23:00:48.000Z",
+      "sourceName": "Palo Alto Unit 42",
+      "sourceUrl": "https://unit42.paloaltonetworks.com/feed",
+      "category": "research",
+      "imageUrl": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Listicle_Category_1505x922-1.jpg"
+    },
     {
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -109,6 +291,27 @@
       "category": "news"
     },
     {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "link": "https://mistral.ai/pricing/",
+      "description": "Comments",
+      "guid": "https://mistral.ai/pricing/",
+      "pubDate": "2026-12-22T22:02:33.000Z",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/rss",
+      "category": "community"
+    },
+    {
+      "title": "Agent-Reach v1.6.3",
+      "link": "https://kitploit.com/en/posts/agent-reach-d6ee18c054ebb5ad",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "guid": "https://kitploit.com/en/posts/agent-reach-d6ee18c054ebb5ad",
+      "pubDate": "2026-12-22T21:50:22.000Z",
+      "sourceName": "KitPloit",
+      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
+      "category": "offensive",
+      "imageUrl": "https://assets.kitploit.com/production/public/tools/55498/9d422103701c32ec537ecd8492603228bb186764284cf0cc67cd3ea7b193cee0-display-v1.webp"
+    },
+    {
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "description": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
@@ -117,16 +320,6 @@
       "sourceName": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "category": "news"
-    },
-    {
-      "title": "AI is worse for the climate than previously known",
-      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "description": "Comments",
-      "guid": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "pubDate": "2026-12-22T21:02:33.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
     },
     {
       "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
@@ -140,14 +333,14 @@
       "imageUrl": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/21/continuum-benchmark-calibrated-Figure-1.png"
     },
     {
-      "title": "Blood – Programming Language",
-      "link": "https://github.com/anomalyco/blood",
-      "description": "Comments",
-      "guid": "https://github.com/anomalyco/blood",
-      "pubDate": "2026-12-22T20:37:35.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
+      "title": "A File Was Shared in Teams. Who Downloaded It?",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-3-email-saas-collaboration/",
+      "description": "Wave 3 connects email, SaaS, collaboration and data movement records so examiners can follow a shared link to the underlying file activity.",
+      "guid": "https://aboutdfir.com/?p=10968",
+      "pubDate": "2026-12-22T20:50:00.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
     },
     {
       "title": "Yazio Data Breach Impacts 26.5 Million Users",
@@ -168,6 +361,16 @@
       "sourceName": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/rss",
       "category": "community"
+    },
+    {
+      "title": "Inside a Backup Server Intrusion — What Was Deleted, Encrypted or Wiped?",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-4-infrastructure-recovery/",
+      "description": "Follow a remote logon into a backup console, confirm repository file deletions and investigate why six virtual machines disappeared from the same datastore.",
+      "guid": "https://aboutdfir.com/?p=10969",
+      "pubDate": "2026-12-22T20:20:00.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
     },
     {
       "title": "Chaining IDOR, Verb Tampering and XXE in HTB Web Attacks Skill Assessment",
@@ -207,16 +410,6 @@
       "description": "Comments",
       "guid": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "pubDate": "2026-12-22T19:46:26.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
-      "title": "I do not consent to be governed by AI corporations",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "description": "Comments",
-      "guid": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "pubDate": "2026-12-22T19:28:08.000Z",
       "sourceName": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/rss",
       "category": "community"
@@ -285,6 +478,27 @@
       "category": "news"
     },
     {
+      "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
+      "link": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/",
+      "description": "The US DOJ unseals charges against two alleged ShinyHunters hackers over $30 million in extortion demands, corporate data theft and BreachForums operations.",
+      "guid": "https://hackread.com/?p=153934",
+      "pubDate": "2026-12-22T18:44:02.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
+    },
+    {
+      "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
+      "link": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+      "description": "Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between individual statistics often reveal more than the numbers themselves. Here are three ways to look beyond the headline figures, identify emerging risks, assess detection coverage, and […] The post Annual Threat Reports: Finding the Insights That Matter to Your SOC appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187232",
+      "pubDate": "2026-12-22T18:26:55.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news",
+      "imageUrl": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-99815079c2-4-2048x1350-2.webp/Featuredimage"
+    },
+    {
       "title": "HAR-CTF-01 | The HARvested Secret",
       "link": "https://infosecwriteups.com/har-ctf-01-the-harvested-secret-87099d805e1b?source=rss----7b722bfd1b8d---4",
       "description": "",
@@ -318,15 +532,15 @@
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
     },
     {
-      "title": "How to set up HexStrike AI on a Mac with a free OpenRouter model",
-      "link": "https://bot2root.medium.com/how-to-set-up-hexstrike-ai-on-a-mac-with-a-free-openrouter-model-142033d4963f?source=rss------bug_bounty-5",
-      "description": "A simple step-by-step guide: install HexStrike, connect it to VS Code, and run it with a free AI model Continue reading on Medium »",
-      "guid": "https://medium.com/p/142033d4963f",
-      "pubDate": "2026-12-22T17:33:19.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1400/1*5_mxYE-kn0c6m9NOa8Et6g.png"
+      "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
+      "link": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
+      "description": "Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named LeaderboardCoup by JFrog Security Research, pushed fake add-ons straight to the top of the directory’s “Hot” and “Trending” lists ahead of […] The post Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187362",
+      "pubDate": "2026-12-22T17:31:22.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news",
+      "imageUrl": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-ac0af74836-Vercel-attack-chain.webp/Featuredimage"
     },
     {
       "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
@@ -338,6 +552,16 @@
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "category": "news",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
+    },
+    {
+      "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
+      "link": "https://cybersecuritynews.com/att-59-million-settlement/",
+      "description": "AT&T has agreed to pay $59 million to settle claims from 43 state attorneys general that it failed to protect customer data in two separate breaches. The deal, announced on December 17, 2026, also forces the company to change how it secures data, handles vendors and tells customers about incidents. New York Attorney General Letitia […] The post AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187325",
+      "pubDate": "2026-12-22T16:44:27.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news"
     },
     {
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
@@ -370,6 +594,16 @@
       "category": "community"
     },
     {
+      "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
+      "link": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
+      "description": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card numbers and bank account numbers were not affected. The unauthorized access began on November 15, 2026, and Yazio discovered […] The post Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187109",
+      "pubDate": "2026-12-22T16:00:29.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news"
+    },
+    {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "description": "Comments",
@@ -380,17 +614,6 @@
       "category": "community"
     },
     {
-      "title": "When Your Rate-Limit Reads the Past: Bypassing a 5-Widget Cap",
-      "link": "https://medium.com/@mohmed200.mg/when-your-rate-limit-reads-the-past-bypassing-a-5-widget-cap-8f2ecb045a71?source=rss------bug_bounty-5",
-      "description": "Vulnerability: Business logic flaw — non-atomic quota enforcement (check-then-act race), with insufficient rate limiting as a contributing… Continue reading on Medium »",
-      "guid": "https://medium.com/p/8f2ecb045a71",
-      "pubDate": "2026-12-22T15:38:02.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/630/1*to68xrAa-BGmOwWBoRhCKQ.png"
-    },
-    {
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "description": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
@@ -399,27 +622,6 @@
       "sourceName": "BleepingComputer",
       "sourceUrl": "https://www.bleepingcomputer.com/feed/",
       "category": "news"
-    },
-    {
-      "title": "2FA Bypass Explained: Bypassing Two-Factor Authentication — PortSwigger Lab Walkthrough",
-      "link": "https://medium.com/@majid.404.pk/2fa-bypass-explained-bypassing-two-factor-authentication-portswigger-lab-walkthrough-fc588a202c4f?source=rss------bug_bounty-5",
-      "description": "Platform: PortSwigger Web Security Academy Category: Authentication Vulnerabilities Difficulty: Apprentice Status: ✅ Solved Continue reading on Medium »",
-      "guid": "https://medium.com/p/fc588a202c4f",
-      "pubDate": "2026-12-22T15:15:21.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty"
-    },
-    {
-      "title": "Finding Security Vulnerabilities in Modern Web Applications: A Practical Guide for Ethical Hackers…",
-      "link": "https://infosecwriteups.com/finding-security-vulnerabilities-in-modern-web-applications-a-practical-guide-for-ethical-hackers-6fda6ff589a0?source=rss------bug_bounty-5",
-      "description": "Non-member Link: https://samadhanshimple.medium.com/6fda6ff589a0?sk=7507d251a62bfe409f3123fbbda7d248 Continue reading on InfoSec Write-ups »",
-      "guid": "https://medium.com/p/6fda6ff589a0",
-      "pubDate": "2026-12-22T15:01:05.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1672/1*DZ7vRLGW4tlFpelUek39RA.png"
     },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -433,14 +635,14 @@
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
     },
     {
-      "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
-      "description": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market operated for over five years, facilitating the sale of illicit drugs, including cocaine, heroin, crystal methamphetamine and fentanyl. At the time … More → The post Archetyp dark web drug market founder sentenced to nine years in prison appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395220",
-      "pubDate": "2026-12-22T14:48:47.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
-      "category": "news"
+      "title": "What Ran on the Endpoint? New EDR, Linux and macOS Evidence Guides",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-2-endpoint-telemetry/",
+      "description": "Wave 2 adds 60 endpoint telemetry records and four playbooks for tracing process activity across Windows, Linux and macOS.",
+      "guid": "https://aboutdfir.com/?p=10967",
+      "pubDate": "2026-12-22T14:50:00.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
     },
     {
       "title": "My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence",
@@ -452,16 +654,6 @@
       "sourceUrl": "https://securityaffairs.co/wordpress/feed",
       "category": "news",
       "imageUrl": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/La-fabbrica-del-cybercrimine_en.png?resize=683%2C1024&#038;ssl=1"
-    },
-    {
-      "title": "Abstract introduces real-time detection and response for AI-driven threats",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
-      "description": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed. Attackers now use AI agents that go from first access … More → The post Abstract introduces real-time detection and response for AI-driven threats appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395219",
-      "pubDate": "2026-12-22T14:34:10.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
-      "category": "news"
     },
     {
       "title": "Game Over: Continue?",
@@ -483,6 +675,16 @@
       "sourceUrl": "https://securityaffairs.co/wordpress/feed",
       "category": "news",
       "imageUrl": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-39.png?resize=1024%2C695&#038;ssl=1"
+    },
+    {
+      "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
+      "link": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
+      "description": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day. If your iPhone […] The post Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187143",
+      "pubDate": "2026-12-22T14:13:05.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news"
     },
     {
       "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
@@ -507,27 +709,6 @@
       "imageUrl": "https://assets.kitploit.com/production/public/tools/53911/80c45063cba5486a6bef3b45d00981048bb45515ad244f32c792408d3799269a-display-v1.webp"
     },
     {
-      "title": "My First Valid High-Severity Finding: The Bug I Almost Missed",
-      "link": "https://medium.com/@omarmohamedelsayed9009/my-first-valid-high-severity-finding-the-bug-i-almost-missed-2c996b0a12bf?source=rss------bug_bounty-5",
-      "description": "After hours of hunting on a private bug bounty program, I was tired and frustrated. I had spent a long time mapping the website and… Continue reading on Medium »",
-      "guid": "https://medium.com/p/2c996b0a12bf",
-      "pubDate": "2026-12-22T13:48:56.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/640/1*MDgNN5jIhJkI6lhMTO8EDw.jpeg"
-    },
-    {
-      "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
-      "description": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party gained access to Yodeck’s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content and data inside Yodeck accounts may also have been accessed,” the company wrote on its status … More → The post Attackers breach Yodeck cloud, push malware to devices running customers’ screens appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395198",
-      "pubDate": "2026-12-22T13:48:11.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
-      "category": "news"
-    },
-    {
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
       "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.",
@@ -535,26 +716,6 @@
       "pubDate": "2026-12-22T13:47:29.000Z",
       "sourceName": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/rss",
-      "category": "news"
-    },
-    {
-      "title": "Linux on Apple Silicon M1-M6",
-      "link": "https://aurorasilicon.org/",
-      "description": "Comments",
-      "guid": "https://aurorasilicon.org/",
-      "pubDate": "2026-12-22T13:38:26.000Z",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/rss",
-      "category": "community"
-    },
-    {
-      "title": "Airia expands AI control plane with agent identity and delegation controls",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
-      "description": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Identity has never been more complicated Enterprise identity was built to answer one question: which person is … More → The post Airia expands AI control plane with agent identity and delegation controls appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395202",
-      "pubDate": "2026-12-22T13:33:50.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
       "category": "news"
     },
     {
@@ -578,46 +739,25 @@
       "category": "research"
     },
     {
-      "title": "Vuldroid Walkthrough: Exploiting a Vulnerable Android App (Part 1)",
-      "link": "https://medium.com/@Mr_Error/vuldroid-walkthrough-exploiting-a-vulnerable-android-app-part-1-9bb761aacb8a?source=rss------bug_bounty-5",
-      "description": "Welcome back. This time we’re taking on Vuldroid, another intentionally vulnerable Android app, built to show how these bugs actually look… Continue reading on Medium »",
-      "guid": "https://medium.com/p/9bb761aacb8a",
-      "pubDate": "2026-12-22T13:01:05.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/2600/0*yLPEtBqusLUZr_4I"
-    },
-    {
-      "title": "Things I Always Check for Broken Access Control in a Web App",
-      "link": "https://medium.com/@vedanthore/things-i-always-check-for-broken-access-control-in-a-web-app-c467383677a6?source=rss------bug_bounty-5",
-      "description": "Broken access control is OWASP number one for a reason - here is the exact checklist I run on every web app I test. Continue reading on Medium »",
-      "guid": "https://medium.com/p/c467383677a6",
-      "pubDate": "2026-12-22T13:01:03.000Z",
-      "sourceName": "Medium Bug Bounty Tag",
-      "sourceUrl": "https://medium.com/feed/tag/bug-bounty",
-      "category": "bugbounty",
-      "imageUrl": "https://cdn-images-1.medium.com/max/2048/1*N2ZARG_uhUbz_e7CtxaOzQ.jpeg"
-    },
-    {
-      "title": "Brava Voyage brings real-world SecOps to the CTF arena",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
-      "description": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores that reality is measuring something other than the … More → The post Brava Voyage brings real-world SecOps to the CTF arena appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395151",
-      "pubDate": "2026-12-22T13:00:15.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
+      "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
+      "link": "https://cybersecuritynews.com/fake-muse-apps/",
+      "description": "Apple removed five fake Muse apps from its App Store after a security researcher found they could hijack Facebook accounts even when users completed two-factor authentication (2FA). The apps borrowed the name and logo of Meta’s Muse AI assistant to appear legitimate. Unlike a phishing page that only looks like Facebook, the sign-in page users […] The post Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187078",
+      "pubDate": "2026-12-22T12:40:48.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
       "category": "news"
     },
     {
-      "title": "Microsoft CEO warns AI could drive up the price of staying safe",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
-      "description": "AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post. “As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns. He compared the situation to fire. It took centuries to develop the fire codes, fire departments and insurance that keep … More → The post Microsoft CEO warns AI could drive up the price of staying safe appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395147",
-      "pubDate": "2026-12-22T12:27:55.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
-      "category": "news"
+      "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
+      "link": "https://cybersecuritynews.com/iphone-exploit-kits/",
+      "description": "Hackers are hiding the Coruna and DarkSword iPhone exploit kits on compromised websites, gambling mirrors, and pages that look like routine verification screens. A December investigation found 871 URLs that matched browser-level signs associated with the kits. Of those, 189 had no detections from the security engines shown in the URL reports. A separate set […] The post Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners appeared first on Cyber Security News.",
+      "guid": "https://cybersecuritynews.com/?p=187014",
+      "pubDate": "2026-12-22T12:36:35.000Z",
+      "sourceName": "Cyber Security News",
+      "sourceUrl": "https://www.cybersecuritynews.com/feed/",
+      "category": "news",
+      "imageUrl": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-35057e0ff0-Attack-flow-_Source---VirusTotal_.webp/Featuredimage"
     },
     {
       "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
@@ -627,6 +767,16 @@
       "pubDate": "2026-12-22T12:26:58.000Z",
       "sourceName": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/rss",
+      "category": "news"
+    },
+    {
+      "title": "SugarBabies Dating Site Leak Exposes 2.2M Photos, Videos and ID Docs",
+      "link": "https://hackread.com/sugarbabies-dating-site-leak-photos-videos-id-docs/",
+      "description": "Cybersecurity researcher Jeremiah Fowler found unsecured cloud storage linked to SugarBabies, exposing sensitive user data and creating identity theft and sextortion risks.",
+      "guid": "https://hackread.com/?p=153911",
+      "pubDate": "2026-12-22T12:21:09.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
       "category": "news"
     },
     {
@@ -703,6 +853,16 @@
       "category": "news"
     },
     {
+      "title": "InfoSec News Nuggets – 12/22/2026",
+      "link": "https://aboutdfir.com/infosec-news-nuggets-12-22-2026/",
+      "description": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks Apple released new iOS and iPadOS versions fixing CVE-2026-145459, a CVSS 7.0 flaw in MobileBackup that could allow arbitrary code execution when a maliciously crafted SQLite database is processed, and the fix restricts the folders where SQLite databases are handled during backup. Apple said […]",
+      "guid": "https://aboutdfir.com/?p=11108",
+      "pubDate": "2026-12-22T11:52:49.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
+    },
+    {
       "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
       "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
       "description": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.",
@@ -710,16 +870,6 @@
       "pubDate": "2026-12-22T11:52:33.000Z",
       "sourceName": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/rss",
-      "category": "news"
-    },
-    {
-      "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
-      "description": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse. Customers participating in Anthropic’s Cyber Verification Program found that Opus 5.6 matched or exceeded Mythos 5.2 in vulnerability discovery. In some cases, the model uncovered security flaws in code that Mythos 5.2 had already examined. Vulnerability discovery Opus 5.6 scored 91.2% on Anthropic’s … More → The post Anthropic puts limits on Claude Opus 5.6’s hacking skills appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395145",
-      "pubDate": "2026-12-22T11:20:48.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
       "category": "news"
     },
     {
@@ -785,16 +935,6 @@
       "category": "news"
     },
     {
-      "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
-      "description": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the phone is vulnerable, loading a malicious page is enough to infect it, and the owner doesn’t have … More → The post Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395123",
-      "pubDate": "2026-12-22T09:38:23.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
-      "category": "news"
-    },
-    {
       "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
       "description": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog.",
@@ -802,16 +942,6 @@
       "pubDate": "2026-12-22T09:36:25.000Z",
       "sourceName": "Graham Cluley",
       "sourceUrl": "https://www.grahamcluley.com/feed/",
-      "category": "news"
-    },
-    {
-      "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-      "description": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In ExploitBench Plus, which tests whether models can exploit a known vulnerability to execute arbitrary code within the … More → The post OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395121",
-      "pubDate": "2026-12-22T09:30:18.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
       "category": "news"
     },
     {
@@ -867,16 +997,6 @@
       "sourceUrl": "https://feeds.feedburner.com/TheHackersNews",
       "category": "news",
       "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg"
-    },
-    {
-      "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
-      "description": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and modify them on their own hardware. The company took nine recently released models of … More → The post Open-weight AI models are just a few months behind the best closed ones at hacking appeared first on Help Net Security.",
-      "guid": "https://www.helpnetsecurity.com/?p=395100",
-      "pubDate": "2026-12-22T07:17:13.000Z",
-      "sourceName": "Help Net Security",
-      "sourceUrl": "https://www.helpnetsecurity.com/feed",
-      "category": "news"
     },
     {
       "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
@@ -1039,6 +1159,26 @@
       "category": "news"
     },
     {
+      "title": "Following One Logon Across Twelve Servers with AboutDFIR",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-1-5-evidence-relationships/",
+      "description": "Wave 1.5 connects 18 evidence relationships, 25 correlation fields and nine playbooks. A Kerberos example shows how to scope a multi-host investigation.",
+      "guid": "https://aboutdfir.com/?p=10966",
+      "pubDate": "2026-12-21T22:50:00.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
+    },
+    {
+      "title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+      "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+      "description": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+      "guid": "https://hackread.com/?p=153901",
+      "pubDate": "2026-12-21T22:30:37.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
+    },
+    {
       "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
       "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
       "description": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42.",
@@ -1060,6 +1200,16 @@
       "category": "community"
     },
     {
+      "title": "How AI Is Changing Phishing Training",
+      "link": "https://hackread.com/how-ai-is-changing-phishing-training/",
+      "description": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
+      "guid": "https://hackread.com/?p=153675",
+      "pubDate": "2026-12-21T22:00:00.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
+    },
+    {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "description": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
@@ -1068,17 +1218,6 @@
       "sourceName": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/rss.xml",
       "category": "news"
-    },
-    {
-      "title": "wazuh v4.14.12",
-      "link": "https://kitploit.com/en/posts/wazuh-24bdc6cd35c98f0a",
-      "description": "Open-source XDR and SIEM platform for threat detection, log analysis, file integrity monitoring, vulnerability assessment, and compliance management across endpoints and cloud workloads.",
-      "guid": "https://kitploit.com/en/posts/wazuh-24bdc6cd35c98f0a",
-      "pubDate": "2026-12-21T21:46:17.000Z",
-      "sourceName": "KitPloit",
-      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
-      "category": "offensive",
-      "imageUrl": "https://assets.kitploit.com/production/public/tools/312/b30506b109073b47e96e3403771991e0d7a16474f4b690ac89c43d867d739d42.png"
     },
     {
       "title": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
@@ -1091,15 +1230,14 @@
       "category": "news"
     },
     {
-      "title": "awesome-astra-side-channel",
-      "link": "https://kitploit.com/en/tools/github/sumleo/awesome-astra-side-channel",
-      "description": "What it never saw or heard, the model inferred. GPT-6.3 Astra side-channel tests across video, audio and images: handwriting from pen motion, typing from key sounds, lip reading, pixelated text. Original posts, caveats and failed replications. 侧信道测评合集",
-      "guid": "https://kitploit.com/en/tools/github/sumleo/awesome-astra-side-channel",
-      "pubDate": "2026-12-21T20:46:57.000Z",
-      "sourceName": "KitPloit",
-      "sourceUrl": "http://feeds.feedburner.com/PentestTools",
-      "category": "offensive",
-      "imageUrl": "https://assets.kitploit.com/production/public/tools/67237/0dd436ece80e0e5af56033d1a751faf800347f7671989983dcdf2cbf6e4a9ca3-display-v1.webp"
+      "title": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+      "link": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+      "description": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers…",
+      "guid": "https://hackread.com/?p=153895",
+      "pubDate": "2026-12-21T20:27:35.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
     },
     {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -1110,6 +1248,16 @@
       "sourceName": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/rss.xml",
       "category": "news"
+    },
+    {
+      "title": "Who Was Using That IP Address? Network and Identity Evidence in AboutDFIR",
+      "link": "https://aboutdfir.com/search-and-lookup-wave-1-network-identity/",
+      "description": "Follow a VPN address through session accounting and a Windows logon. Wave 1 adds 52 network and identity records to Search & Lookup.",
+      "guid": "https://aboutdfir.com/?p=10965",
+      "pubDate": "2026-12-21T18:50:00.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
     },
     {
       "title": "How the World Got Owned: The 1990s, Part Two",
@@ -1133,6 +1281,16 @@
       "imageUrl": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/06/10/teajio.jpg"
     },
     {
+      "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+      "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+      "description": "French investment firm Ardian confirms a CRM data breach as WhiteArmor hackers claim to have stolen 581GB of sensitive data and demand $10M in Bitcoin.",
+      "guid": "https://hackread.com/?p=153890",
+      "pubDate": "2026-12-21T18:39:31.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
+    },
+    {
       "title": "21st December– Threat Intelligence Report",
       "link": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
       "description": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […] The post 21st December– Threat Intelligence Report appeared first on Check Point Research.",
@@ -1141,6 +1299,16 @@
       "sourceName": "Check Point Research",
       "sourceUrl": "https://research.checkpoint.com/feed",
       "category": "research"
+    },
+    {
+      "title": "Best Static Analysis Tools for C# and .NET Enterprise Applications (2026)",
+      "link": "https://hackread.com/best-static-analysis-tools-c-net-enterprise-applications/",
+      "description": "Compare the six best static analysis tools for C# and .NET in 2026, covering enterprise security, code quality,…",
+      "guid": "https://hackread.com/?p=153804",
+      "pubDate": "2026-12-21T17:10:09.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
     },
     {
       "title": "Introducing the new rule management experience in the AWS WAF console",
@@ -1164,6 +1332,16 @@
       "category": "cloud"
     },
     {
+      "title": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
+      "link": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
+      "description": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
+      "guid": "https://hackread.com/?p=153875",
+      "pubDate": "2026-12-21T16:20:35.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
+    },
+    {
       "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
       "link": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
       "description": "Five fake Meta Muse apps made it onto Apple's App Store, allowing attackers to take over Facebook accounts.",
@@ -1174,6 +1352,16 @@
       "category": "research"
     },
     {
+      "title": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
+      "link": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
+      "description": "Apple approved five fake Meta Muse apps that could steal Facebook sessions even after users completed two-factor authentication, a researcher reports.",
+      "guid": "https://hackread.com/?p=153851",
+      "pubDate": "2026-12-21T15:44:10.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
+      "category": "news"
+    },
+    {
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
       "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
       "description": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
@@ -1181,6 +1369,16 @@
       "pubDate": "2026-12-21T15:27:39.000Z",
       "sourceName": "Dark Reading",
       "sourceUrl": "https://www.darkreading.com/rss.xml",
+      "category": "news"
+    },
+    {
+      "title": "Ivan Montik on how to identify and develop future business leaders",
+      "link": "https://hackread.com/ivan-montik-how-to-develop-future-business-leaders/",
+      "description": "Ivan Montik explains how to identify future business leaders, prepare employees for promotion and give the new CEO space to make day-to-day decisions.",
+      "guid": "https://hackread.com/?p=153823",
+      "pubDate": "2026-12-21T14:50:51.000Z",
+      "sourceName": "HackRead",
+      "sourceUrl": "https://www.hackread.com/feed",
       "category": "news"
     },
     {
@@ -1223,6 +1421,16 @@
       "sourceName": "Malwarebytes Labs",
       "sourceUrl": "https://www.malwarebytes.com/blog/feed",
       "category": "research"
+    },
+    {
+      "title": "InfoSec News Nuggets – 12/21/2026",
+      "link": "https://aboutdfir.com/infosec-news-nuggets-12-21-2026/",
+      "description": "Five Fake Meta Muse Apps on Apple’s App Store Hijack Facebook Accounts Despite 2FA A researcher found five iOS apps on Apple’s App Store impersonating Meta’s Muse AI agent, all running from the same backend and since removed, that were used to steal Facebook login sessions. Each app passes review as a harmless AI tool, […]",
+      "guid": "https://aboutdfir.com/?p=11019",
+      "pubDate": "2026-12-21T11:59:00.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive"
     },
     {
       "title": "IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats",
@@ -1317,6 +1525,39 @@
       "sourceName": "SANS Internet Storm Center",
       "sourceUrl": "https://isc.sans.edu/rssfeed_full.xml",
       "category": "research"
+    },
+    {
+      "title": "From Event IDs to Evidence: Expanding AboutDFIR’s Search & Lookup",
+      "link": "https://aboutdfir.com/from-event-ids-to-evidence-aboutdfir-search-and-lookup/",
+      "description": "Drawing on my experience as a digital forensic examiner and incident response leader, I explain how AboutDFIR's Search & Lookup connects 289 reference records and 55 platform-specific evidence examples to investigative questions and defensible digital forensic conclusions across BEC, nation-state, organized eCrime and insider threat investigations.",
+      "guid": "https://aboutdfir.com/?p=10727",
+      "pubDate": "2026-12-20T17:46:39.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive",
+      "imageUrl": "https://aboutdfir.com/wp-content/uploads/aboutdfir-forwarding-platforms-v130.jpg"
+    },
+    {
+      "title": "A Fake Amazon Recall Voicemail Landed on My Phone",
+      "link": "https://aboutdfir.com/fake-amazon-recall-voicemail/",
+      "description": "I recognized an Amazon recall voicemail as impersonation and traced it to a fake sign-in page. Here’s what the evidence shows and where to report phishing URLs.",
+      "guid": "https://aboutdfir.com/?p=10678",
+      "pubDate": "2026-12-20T06:39:17.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive",
+      "imageUrl": "https://aboutdfir.com/wp-content/uploads/amazon-recall-voicemail-transcript.png"
+    },
+    {
+      "title": "AboutDFIR’s New Look and What Changed After the Year-End Overhaul",
+      "link": "https://aboutdfir.com/aboutdfir-new-look-and-site-update/",
+      "description": "AboutDFIR’s new DA logo and beveled wordmark, clearer homepage guidance, 346 verified training metadata improvements, expanded glossary and media, 2027 conferences, directories, and contributor tools.",
+      "guid": "https://aboutdfir.com/?p=10607",
+      "pubDate": "2026-12-20T03:05:24.000Z",
+      "sourceName": "About DFIR",
+      "sourceUrl": "https://aboutdfir.com/feed",
+      "category": "offensive",
+      "imageUrl": "https://aboutdfir.com/wp-content/uploads/aboutdfir-da-monogram-150x150.png"
     },
     {
       "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
@@ -1457,7 +1698,7 @@
       "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
       "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
       "description": "",
-      "guid": "https://www.crowdstrike.com/?p=779982",
+      "guid": "https://www.crowdstrike.com/?p=271207",
       "pubDate": "2026-12-18T06:00:00.000Z",
       "sourceName": "CrowdStrike Blog",
       "sourceUrl": "https://www.crowdstrike.com/blog/feed",
@@ -1791,47 +2032,6 @@
       "sourceUrl": "https://securelist.com/feed/",
       "category": "research",
       "imageUrl": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/15205720/pickles1_securelist-featured_1200x600-990x400.jpg"
-    },
-    {
-      "title": "Risky Business #864 -- IIS had a bad week",
-      "link": "https://risky.biz/RB864/",
-      "description": "On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the week’s cybersecurity news, including: IIS had a rough week Using deception to trick AOFs may bear fruit The Woolworths hack goes political in the stupidest possible way Trump signs AI cybersecurity EO Much, much more This week’s show is brought to you by Push Security. Principal Security Researcher Jon Cave joins Patrick Gray to chat about the company’s threat intelligence leaderboard. It’s an analysis of the breakthrough rate of the current popular attacker tools and kits. Risky Business weekly will return on the afternoon of Wednesday, January 13 (AEDT… so Tuesday evening US time!) This episode is also available on YouTube Show notes NemesIIS (CVE-2026-142748) ASP.NET RCE Multiple ransomware groups hit Microsoft NemesIIS vulnerability CVE-2026-105519 Microsoft IIS flaw ARTEX campaign reportedly compromised 81 US government IIS servers Tracebit AI-agent game-lure experiment DAY JOHNSON⚡️ (@daycyberwox) on X Dynamic Weird Machine Programming Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find Australian prime minister urges human control of AI amid wave of cyberattacks | Reuters Trump AI cybersecurity national security memorandum | Cybersecurity Dive TRACE Act would require identity checks for some foreign-adversary AI model downloads | gottheimer.house.gov Advocates press Congress to include Stop CSAM Act in defense bill | cyberscoop.com Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers | cyberscoop.com Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping | The Record Cyberattack on investment giant Principal bars millions from accessing retirement accounts | therecord.media Hackers reportedly breach US Cyber Command and target the Pentagon | BleepingComputer GitHub says attackers breached 4,300 internal repositories | BleepingComputer PostHog details attack t",
-      "guid": "https://risky.biz/RB864/",
-      "pubDate": "2026-12-16T04:43:53.000Z",
-      "sourceName": "Risky Business",
-      "sourceUrl": "https://risky.biz/feeds/risky-business",
-      "category": "news"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33630",
-      "description": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "guid": "https://isc.sans.edu/diary/rss/33630",
-      "pubDate": "2026-12-16T04:25:11.000Z",
-      "sourceName": "SANS Internet Storm Center",
-      "sourceUrl": "https://isc.sans.edu/rssfeed_full.xml",
-      "category": "research"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-      "guid": "https://krebsonsecurity.com/?p=74668",
-      "pubDate": "2026-12-16T03:00:29.000Z",
-      "sourceName": "Krebs on Security",
-      "sourceUrl": "https://krebsonsecurity.com/feed/",
-      "category": "news",
-      "imageUrl": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png"
-    },
-    {
-      "title": "Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity",
-      "link": "https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity",
-      "description": "With experienced incident responders in short supply, the time to line up MDR, an IR retainer, and a response plan is before an attack, not during one. Categories: Security Operations Tags: Incident Response, Managed Detection and Response",
-      "guid": "blt3e7ee1f164c85a2e",
-      "pubDate": "2026-12-16T00:00:00.000Z",
-      "sourceName": "Sophos Security Ops",
-      "sourceUrl": "https://news.sophos.com/en-us/category/security-operations/feed/",
-      "category": "tools"
     }
   ]
 }
